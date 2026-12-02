@@ -84,7 +84,7 @@ There are many aim assist addons for Meteor. Here's what sets this one apart:
 
 <div align="center">
 
-<img width="3324" height="13613" alt="diagram" src="https://github.com/user-attachments/assets/abcee9d3-cec7-4825-bdd0-a4c92305ecb2" />
+<img width="2809" height="18085" alt="diagram" src="https://github.com/user-attachments/assets/a6685a75-06f6-40dd-97d5-b8821e8219cd" />
 
 *diagram explaining how the add-on works*
 
