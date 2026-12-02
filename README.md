@@ -80,13 +80,13 @@ There are many aim assist addons for Meteor. Here's what sets this one apart:
 
 ---
 
-## 📸 Preview
+## addon flowchart
 
 <div align="center">
 
-[![Advanced Aim Assist — Demo](https://img.youtube.com/vi/YW-reiVP2Ls/maxresdefault.jpg)](https://youtu.be/YW-reiVP2Ls)
+<img width="3324" height="13613" alt="diagram" src="https://github.com/user-attachments/assets/abcee9d3-cec7-4825-bdd0-a4c92305ecb2" />
 
-*Click the thumbnail to watch the demo on YouTube*
+*diagram explaining how the add-on works*
 
 </div>
 
